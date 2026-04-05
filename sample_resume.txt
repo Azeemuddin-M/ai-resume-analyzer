@@ -1,0 +1,4 @@
+Name: Azeem
+Skills: Python, Java, HTML
+Projects: Snake Game using Python, Basic Web App
+Education: B.E. in ECE
